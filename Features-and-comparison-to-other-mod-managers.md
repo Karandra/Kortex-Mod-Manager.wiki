@@ -22,36 +22,26 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 		<tr>
 			<td>Supported games</td>
 			<td id="KMM">
-				The Elder Scrolls games starting from Morrowind (including <b>Enderal: Forgotten Stories</b>),
+				The Elder Scrolls games starting from Morrowind.
+				<br>
 				Fallout series starting from <b>Fallout 3</b> and <b>Sacred 2</b>.
 			</td>
 			<td id="MO1">
-				<ul>
-					<li>TES: Oblivion</li>
-					<li>TES: Skyrim</li>
-					<li>Fallout 3</li>
-					<li>Fallout: New Vegas</li>
-				</ul>
+				Oblivion, Skyrim, Fallout 3, Fallout: New Vegas.
 			</td>
 			<td id="MO2">
-				The Elder Scrolls games starting from Morrowind (including <b>Enderal: Forgotten Stories</b>) and
-				Fallout series starting from <b>Fallout 3</b> (including <b>a Tale of Two Wastelands</b>).
+				The Elder Scrolls games starting from Morrowind.
+				<br>
+				Fallout series starting from <b>Fallout 3</b>.
 			</td>
 			<td id="NMM">
-				The Elder Scrolls and Fallout series and many other games.
+				Supports many games including TES and Fallout games.
 			</td>
 			<td id="Vortex">
-				Citation from Vortex page on Nexus Mods:
-				<br>
-				<i>With mod support for over 30 different games and counting - from Dark Souls, Fallout and Skyrim, to the Witcher series and Stardew Valley - Vortex is the most versatile mod manager available.</i>
+				Supports over 30 games including TES and Fallout games.
 			</td>
 			<td id="WryeBash">
-				<ul>
-					<li>TES: Oblivion</li>
-					<li>TES: Skyrim</li>
-					<li>TES: Skyrim SE</li>
-					<li>Fallout 4</li>
-				</ul>
+				Oblivion, Skyrim, Skyrim SE, Fallout 4.
 			</td>
 		</tr>
 		<tr>
