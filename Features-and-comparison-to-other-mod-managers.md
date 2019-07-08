@@ -7,6 +7,7 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 * NMM - [Nexus Mod Manager](https://www.nexusmods.com/site/mods/4)
 * [Vortex](https://www.nexusmods.com/about/vortex) - a successor to NMM by Nexus Mods.
 
+# Features
 <table>
 	<tbody>
 		<tr align="center">
