@@ -93,6 +93,10 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			<td id="MO1">-</td>
 			<td id="Vortex.NMM" colspan="2">:heavy_check_mark:</td>
 		</tr>
+		<tr align="center">
+			<td class="feature-name" align="left">Integrated download manager</td>
+			<td id="KMM.MO2.MO1.Vortex.NMM" colspan="5">:heavy_check_mark:</td>
+		</tr>
 		<tr align="left">
 			<td class="feature-name">
 				Available translation
