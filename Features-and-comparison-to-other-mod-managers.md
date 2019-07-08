@@ -6,18 +6,16 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 * MO2 - [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) (version 2.x)
 * NMM - [Nexus Mod Manager](https://www.nexusmods.com/site/mods/4)
 * [Vortex](https://www.nexusmods.com/about/vortex) - a successor to NMM by Nexus Mods.
-* [Wrye Bash](https://www.nexusmods.com/skyrim/mods/1840) - quite sophisticated mod manager and multipurpose tool for Skyrim and Fallout games.
 
 <table>
 	<tbody>
 		<tr align="center">
-			<th/>
+			<th />
 			<th>Kortex</th>
 			<th>MO2</th>
 			<th>MO1</th>
 			<th>Vortex</th>
 			<th>NMM</th>
-			<th>Wrye Bash</th>
 		</tr>
 		<tr>
 			<td class="feature-name">Supported games</td>
@@ -40,33 +38,19 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			<td id="NMM">
 				Supports many games including TES and Fallout games.
 			</td>
-			<td id="WryeBash">
-				Oblivion, Skyrim, Skyrim SE, Fallout 4.
-			</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Profile management</td>
 			<td id="KMM.MO2" colspan="2">
-				Multiple instances per game, multiple profiles per instance
+				Multiple instances per game, multiple profiles per instance.
 			</td>
 			<td id="MO1">
-				One instance for one MO installation, multiple profiles per instance
+				One instance for one MO installation, multiple profiles per instance.
 			</td>
 			<td id="Vortex">-</td>
 			<td id="NMM">
-				Multiple profiles per game
+				Multiple profiles per game.
 			</td>
-			<td id="WryeBash">
-				One profile per game
-			</td>
-		</tr>
-		<tr>
-			<td class="feature-name">Web-integration</td>
-			<td id="KMM">NexusMods, partially LoversLab and tesall.ru</td>
-			<td id="MO2.MO1.Vortex.NMM" colspan="4">
-				NexusMods
-			</td>
-			<td id="WryeBash">None</td>
 		</tr>
 		<tr>
 			<td class="feature-name">Supported mod package formats</td>
@@ -76,7 +60,31 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			</td>
 			<td id="Vortex">FOMod (XML), freeform</td>
 			<td id="NMM">FOMod (XML, C#), simple</td>
-			<td id="WryeBash">BAIN</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Virtualization scheme</td>
+			<td id="KMM">
+				<b><a href="https://github.com/KerberX/KxVirtualFileSystem">KxVFS</a></b> - based on <b><a href="https://github.com/dokan-dev/dokany">Dokany</a></b> - kernel-mode file system driver.
+			</td>
+			<td id="MO1">
+				<b>Hook.dll</b> - a user-mode WinAPI hooks.
+			</td>
+			<td id="MO2">
+				<b><a href="https://github.com/ModOrganizer2/usvfs">USVFS</a></b> - user-mode WinAPI hooks, a successor to the <b>hook.dll</b>.
+			</td>
+			<td id="Vortex">
+				Hardlinks by default, symlinks, <b>USVFS</b> using an extension.
+			</td>
+			<td id="NMM">
+				Symlinks
+			</td>
+		</tr>
+		<tr>
+			<td class="feature-name">Web-integration</td>
+			<td id="KMM">NexusMods, partially LoversLab and tesall.ru</td>
+			<td id="MO2.MO1.Vortex.NMM" colspan="4">
+				NexusMods
+			</td>
 		</tr>
 		<tr align="center">
 			<td class="feature-name" align="left">Auto-update check</td>
@@ -84,7 +92,6 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			<td id="MO2">:heavy_check_mark:</td>
 			<td id="MO1">-</td>
 			<td id="Vortex.NMM" colspan="2">:heavy_check_mark:</td>
-			<td id="WryeBash">-</td>
 		</tr>
 		<tr align="left">
 			<td class="feature-name">
@@ -112,19 +119,15 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 					<li>Japanese</li>
 				</ul>
 			</td>
-			<td id="MO1">-</td>
+			<td id="MO1">
+				<ul>
+					<li>English</li>
+					<li>...</li>
+				</ul>
+			</td>
 			<td id="Vortex.NMM" colspan="2">
 				<ul>
 					<li>English</li>
-				</ul>
-			</td>
-			<td id="WryeBash">
-				<ul>
-					<li>English</li>
-					<li>German</li>
-					<li>Italian</li>
-					<li>Russian</li>
-					<li>Portuguese</li>
 				</ul>
 			</td>
 		</tr>
@@ -132,12 +135,12 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			<td class="feature-name">Extensions</td>
 			<td id="KMM">Not supported</td>
 			<td id="MO2.MO1" colspan="2">
-				Bundeled with some extensions, additional available at NexusMods.
+				Bundeled with some extensions, additional are available at NexusMods.
 			</td>
 			<td id="Vortex">
-				Additional extensions available at NexusMods
+				Additional extensions are available at NexusMods
 			</td>
-			<td id="NMM.WryeBash" colspan="2">Not supported</td>
+			<td id="NMM">Not supported</td>
 		</tr>
 	</tbody>
 </table>
