@@ -34,7 +34,7 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 				Oblivion, Skyrim, Fallout 3, Fallout: New Vegas.
 			</td>
 			<td id="Vortex">
-				Supports over 30 games including TES and Fallout games.
+				Supports over 50 games including TES and Fallout games.
 			</td>
 			<td id="NMM">
 				Supports many games including TES and Fallout games.
@@ -67,14 +67,14 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			<td id="KMM">
 				<b><a href="https://github.com/KerberX/KxVirtualFileSystem">KxVFS</a></b> - based on <b><a href="https://github.com/dokan-dev/dokany">Dokany</a></b> - kernel-mode file system driver.
 			</td>
-			<td id="MO1">
-				<b>Hook.dll</b> - a user-mode WinAPI hooks.
-			</td>
 			<td id="MO2">
 				<b><a href="https://github.com/ModOrganizer2/usvfs">USVFS</a></b> - user-mode WinAPI hooks, a successor to the <b>hook.dll</b>.
 			</td>
+			<td id="MO1">
+				<b>Hook.dll</b> - a user-mode WinAPI hooks.
+			</td>
 			<td id="Vortex">
-				Hardlinks by default, symlinks, <b>USVFS</b> using an extension.
+				Hardlinks by default, symlinks as optional and not recommended, usvfs as extension and move on certain specific games.
 			</td>
 			<td id="NMM">
 				Symlinks
