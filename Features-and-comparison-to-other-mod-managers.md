@@ -11,61 +11,86 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 <table>
 	<tbody>
 		<tr align="center">
-			<th></th>
+			<th/>
 			<th>Kortex</th>
-			<th>MO1</th>
 			<th>MO2</th>
-			<th>NMM</th>
+			<th>MO1</th>
 			<th>Vortex</th>
+			<th>NMM</th>
 			<th>Wrye Bash</th>
 		</tr>
 		<tr>
-			<td>Supported games</td>
+			<td class="feature-name">Supported games</td>
 			<td id="KMM">
-				The Elder Scrolls games starting from Morrowind.
+				TES games starting from Morrowind.
 				<br>
 				Fallout series starting from <b>Fallout 3</b> and <b>Sacred 2</b>.
+			</td>
+			<td id="MO2">
+				TES games starting from Morrowind.
+				<br>
+				Fallout series starting from <b>Fallout 3</b>.
 			</td>
 			<td id="MO1">
 				Oblivion, Skyrim, Fallout 3, Fallout: New Vegas.
 			</td>
-			<td id="MO2">
-				The Elder Scrolls games starting from Morrowind.
-				<br>
-				Fallout series starting from <b>Fallout 3</b>.
+			<td id="Vortex">
+				Supports over 30 games including TES and Fallout games.
 			</td>
 			<td id="NMM">
 				Supports many games including TES and Fallout games.
-			</td>
-			<td id="Vortex">
-				Supports over 30 games including TES and Fallout games.
 			</td>
 			<td id="WryeBash">
 				Oblivion, Skyrim, Skyrim SE, Fallout 4.
 			</td>
 		</tr>
 		<tr>
-			<td>Profile management</td>
+			<td class="feature-name">Profile management</td>
+			<td id="KMM.MO2" colspan="2">
+				Multiple instances per game, multiple profiles per instance
+			</td>
+			<td id="MO1">
+				One instance for one MO installation, multiple profiles per instance
+			</td>
+			<td id="Vortex">-</td>
+			<td id="NMM">
+				Multiple profiles per game
+			</td>
+			<td id="WryeBash">
+				One profile per game
+			</td>
 		</tr>
 		<tr>
-			<td>Web-integration</td>
+			<td class="feature-name">Web-integration</td>
+			<td id="KMM">NexusMods, partially LoversLab and tesall.ru</td>
+			<td id="MO2.MO1.Vortex.NMM" colspan="4">
+				NexusMods
+			</td>
+			<td id="WryeBash">None</td>
 		</tr>
 		<tr>
-			<td>Supported mod package formats</td>
+			<td class="feature-name">Supported mod package formats</td>
+			<td id="KMM">FOMod (XML), KMP</td>
+			<td id="MO2.MO1" colspan="2">
+				FOMod (XML, C#), freeform
+			</td>
+			<td id="Vortex">FOMod (XML), freeform</td>
+			<td id="NMM">FOMod (XML, C#), simple</td>
+			<td id="WryeBash">BAIN</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Auto-update check</td>
+			<td class="feature-name" align="left">Auto-update check</td>
 			<td id="KMM">:x:</td>
-			<td id="MO1">-</td>
 			<td id="MO2">:heavy_check_mark:</td>
-			<td id="NMM">-</td>
-			<td id="Vortex">:heavy_check_mark:</td>
+			<td id="MO1">-</td>
+			<td id="Vortex.NMM" colspan="2">:heavy_check_mark:</td>
 			<td id="WryeBash">-</td>
 		</tr>
 		<tr align="left">
-			<td>Available translation
-			<br>
-			<i>default distribution</i>
+			<td class="feature-name">
+				Available translation
+				<br>
+				<i>default distribution</i>
 			</td>
 			<td id="KMM">
 				<ul>
@@ -73,7 +98,6 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 					<li>Russian</li>
 				</ul>
 			</td>
-			<td id="MO1">-</td>
 			<td id="MO2">
 				<ul>
 					<li>English</li>
@@ -88,12 +112,8 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 					<li>Japanese</li>
 				</ul>
 			</td>
-			<td id="NMM">
-				<ul>
-					<li>English</li>
-				</ul>
-			</td>
-			<td id="Vortex">
+			<td id="MO1">-</td>
+			<td id="Vortex.NMM" colspan="2">
 				<ul>
 					<li>English</li>
 				</ul>
@@ -109,7 +129,15 @@ There's a few mod managers around these days and it's may be a bit difficult to 
 			</td>
 		</tr>
 		<tr>
-			<td>Extensions</td>
+			<td class="feature-name">Extensions</td>
+			<td id="KMM">Not supported</td>
+			<td id="MO2.MO1" colspan="2">
+				Bundeled with some extensions, additional available at NexusMods.
+			</td>
+			<td id="Vortex">
+				Additional extensions available at NexusMods
+			</td>
+			<td id="NMM.WryeBash" colspan="2">Not supported</td>
 		</tr>
 	</tbody>
 </table>
